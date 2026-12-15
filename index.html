@@ -6,13 +6,13 @@
   <title>All Starz - Simulation de Carrière Musicale</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: radial-gradient(circle at top, #132240 0%, #070b14 100%); color: #ffffff; min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 24px 16px; }
+    body { background: radial-gradient(circle at top, #132240 0%, #070b14 100%); color: #ffffff; min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 32px 20px; }
     .container { max-width: 680px; width: 100%; text-align: center; }
-    .badge { display: inline-block; background: rgba(37, 99, 235, 0.2); border: 1px solid #3b82f6; color: #60a5fa; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; margin-bottom: 16px; }
-    h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 12px; background: linear-gradient(90deg, #ffffff, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .badge { display: inline-block; background: rgba(59, 130, 246, 0.2); border: 1px solid #3b82f6; color: #60a5fa; padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 16px; }
+    h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 12px; background: linear-gradient(90deg, #ffffff, #93c5fd); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     p.subtitle { color: #94a3b8; font-size: 1.05rem; line-height: 1.6; margin-bottom: 28px; }
     .btn-group { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 40px; }
-    .btn { padding: 14px 26px; border-radius: 14px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: transform 0.15s; display: inline-block; }
+    .btn { padding: 14px 26px; border-radius: 14px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: transform 0.15s ease, opacity 0.15s ease; }
     .btn:active { transform: scale(0.97); }
     .btn-primary { background: linear-gradient(135deg, #2563eb, #1d4ed8); color: #fff; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35); }
     .btn-secondary { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.15); color: #e2e8f0; }
@@ -20,8 +20,9 @@
     .card { background: rgba(15, 23, 42, 0.75); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 18px; padding: 20px; }
     .card h3 { font-size: 1.1rem; margin-bottom: 8px; color: #f8fafc; }
     .card p { font-size: 0.92rem; color: #94a3b8; line-height: 1.5; }
-    .privacy { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 16px; padding: 20px; text-align: left; font-size: 0.85rem; color: #94a3b8; line-height: 1.6; margin-bottom: 24px; }
-    .privacy h2 { color: #f8fafc; font-size: 1.05rem; margin-bottom: 8px; }
+    .privacy { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 16px; padding: 20px; text-align: left; margin-bottom: 24px; }
+    .privacy h2 { font-size: 1.05rem; margin-bottom: 8px; color: #f8fafc; }
+    .privacy p { font-size: 0.85rem; color: #94a3b8; line-height: 1.5; }
     footer { color: #64748b; font-size: 0.85rem; margin-top: auto; }
   </style>
 </head>
@@ -29,21 +30,22 @@
   <div class="container">
     <span class="badge">Jeu Android &bull; Solo &amp; Multijoueur</span>
     <h1>ALL STARZ</h1>
-    <p class="subtitle">Crée ton artiste, enregistre des hits, gère ton énergie, ta réputation et tes finances, et affronte d'autres joueurs dans les classements mondiaux.</p>
+    <p class="subtitle">Crée ton artiste, enregistre des hits, gère ton énergie, ta réputation et tes finances, et affronte les joueurs du monde entier pour devenir une légende de la musique.</p>
 
     <div class="btn-group">
-      <a href="https://itch.io" class="btn btn-primary" target="_blank">Télécharger sur itch.io</a>
+      <a href="https://github.com" class="btn btn-primary" download>Télécharger l'APK (Android)</a>
+      <a href="https://itch.io" class="btn btn-secondary" target="_blank">Voir sur itch.io</a>
       <a href="#features" class="btn btn-secondary">Découvrir le jeu</a>
     </div>
 
     <div id="features" class="grid">
       <div class="card">
         <h3>Carrière Musicale Complète</h3>
-        <p>Enregistre des singles et albums, réalise des concerts, accomplis des objectifs quotidiens et suis l'actualité de l'industrie dans la presse.</p>
+        <p>Enregistre des singles et albums, réalise des concerts, accomplis des objectifs quotidiens et suis l'actualité de l'industrie musicale.</p>
       </div>
       <div class="card">
         <h3>Multijoueur en Temps Réel</h3>
-        <p>Grimpe dans le classement mondial des fans, publie sur le réseau social du jeu, envoie des messages privés et propose des featurings aux autres artistes.</p>
+        <p>Grimpe dans le classement mondial des fans, publie sur le réseau social du jeu, envoie des messages privés et demande des featurings.</p>
       </div>
       <div class="card">
         <h3>Gestion &amp; Stratégie</h3>
@@ -57,7 +59,7 @@
 
     <div id="privacy" class="privacy">
       <h2>Politique de confidentialité (Privacy Policy)</h2>
-      <p><strong>All Starz</strong> respecte la vie privée de ses joueurs. Les données de jeu en ligne (nom d'artiste choisi, statistiques de carrière, publications publiques, demandes de featuring et messages en jeu) sont stockées uniquement via Google Firebase pour assurer le fonctionnement des fonctionnalités multijoueurs. Aucune donnée personnelle sensible n'est vendue ou partagée à des tiers.</p>
+      <p><strong>All Starz</strong> respecte la vie privée de ses joueurs. Les données de jeu en ligne (nom d'artiste choisi, statistiques de carrière, messages publics et privés) sont uniquement utilisées pour le fonctionnement des classements et des fonctionnalités multijoueurs. Aucune donnée personnelle sensible n'est vendue ou partagée à des tiers.</p>
     </div>
 
     <footer>&copy; 2026 All Starz &mdash; Tous droits réservés.</footer>
