@@ -33,7 +33,7 @@
     <p class="subtitle">Crée ton artiste, enregistre des hits, gère ton énergie, ta réputation et tes finances pour devenir une légende mondiale de la musique.</p>
 
     <div class="btn-group">
-      <a href="https://github.com" class="btn btn-primary" download="All-Starz.apk">Télécharger All Starz (Dernière version APK)</a>
+      <a id="apk-btn" href="#" class="btn btn-primary" download="All-Starz.apk">Télécharger All Starz (Dernière version APK)</a>
       <a href="#features" class="btn btn-secondary">Découvrir le jeu</a>
     </div>
 
@@ -63,5 +63,12 @@
 
     <footer>&copy; 2026 All Starz &mdash; Tous droits réservés.</footer>
   </div>
+
+  <script>
+    const user = "noahkevin801-sys";
+    const repo = "All-Starz-site";
+    const file = "All-Starz.apk";
+    document.getElementById("apk-btn").href = "https://github.com" + user + "/" + repo + "/releases/latest/download/" + file;
+  </script>
 </body>
 </html>
