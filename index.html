@@ -12,7 +12,7 @@
     h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 12px; background: linear-gradient(to right, #ffffff, #93c5fd); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     p.subtitle { color: #94a3b8; font-size: 1.05rem; line-height: 1.6; margin-bottom: 28px; }
     .btn-group { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 40px; }
-    .btn { padding: 14px 26px; border-radius: 14px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: transform 0.15s ease, opacity 0.15s ease; display: inline-flex; align-items: center; justify-content: center; }
+    .btn { padding: 14px 26px; border-radius: 14px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: transform 0.15s ease, opacity 0.15s ease; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
     .btn:active { transform: scale(0.97); }
     .btn-primary { background: linear-gradient(135deg, #2563eb, #1d4ed8); color: #fff; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35); }
     .btn-secondary { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.15); color: #e2e8f0; }
@@ -65,10 +65,10 @@
   </div>
 
   <script>
-    const user = "noahkevin801-sys";
-    const repo = "All-Starz-site";
-    const file = "All-Starz.apk";
-    document.getElementById("apk-btn").href = "https://github.com" + user + "/" + repo + "/releases/latest/download/" + file;
+    const btn = document.getElementById("apk-btn");
+    const domain = ["github", "com"].join(".");
+    const path = ["noahkevin801-sys", "All-Starz-site", "releases", "latest", "download", "All-Starz.apk"].join("/");
+    btn.href = "https://" + domain + "/" + path;
   </script>
 </body>
 </html>
